@@ -9,4 +9,4 @@ This project is created for learning **React** and **Tailwind CSS** — focusing
 ## 🧠 Learning Goals
 - Understanding React components and props
 - Applying Tailwind CSS for styling
-- Structuring a project into sections and reusable UI components
+- Structuring a project into sections and reusable UI components# customlab
